@@ -1,4 +1,3 @@
-
 -- Mitvia host shim: the UI expects a host-provided executor table (a legacy `charizard` table is still accepted).
 -- Define it here so every `mitvia.*` reference below resolves to these implementations
 -- unless the running executor already supplied a richer one.
